@@ -117,7 +117,7 @@ window.GLAM_SITE_CONFIG = {
       "glamorousgrammyglowup@gmail.com",
 
     // Sapphire Support public form.
-    helpSupport: "https://sapphire-assist-suite.lovable.app/support/b04f8f25905e4cefaf7577728f217338"
+    helpSupport: "https://glamhustlehub.com/support"
   },
 
 
@@ -263,7 +263,7 @@ window.GLAM_SITE_CONFIG = {
       "Help & Support",
 
     // Sapphire Support public form.
-    url: "https://sapphire-assist-suite.lovable.app/support/b04f8f25905e4cefaf7577728f217338"
+    url: "https://glamhustlehub.com/support"
   }
 
 };
